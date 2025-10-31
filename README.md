@@ -1,1 +1,1 @@
-# Flantland-algo
+# Flantland-algo This C# program calculates the maximum distance any city in Flatland is from the nearest space station by first sorting the station locations, checking distances at the ends, and then finding the largest gap between consecutive stations. It reads input from the console, computes the distance using the `flatlandSpaceStations` function, and writes the result to an output file.
